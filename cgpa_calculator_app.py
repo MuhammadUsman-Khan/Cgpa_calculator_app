@@ -51,7 +51,7 @@ def calculate_cgpa():
         else:
             cgpa = total_point / total_credit
             st.success(f"Your CGPA is {cgpa:.2f}")
-    st.markdown("---"), unsafe_allow_html=True)
+    st.markdown("---")
 
 
 def main():
